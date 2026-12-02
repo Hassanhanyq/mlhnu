@@ -1,0 +1,23 @@
+# environments
+.venv/
+venv/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# jupyter
+.ipynb_checkpoints/
+
+# raw dataset (too big for git; keep local)
+Appliances.json
+Appliances.json.gz
+
+# full-size clean CSV (125 MB, over GitHub's 100 MB limit — use the .gz instead)
+reviews_clean.csv
+
+# OS / editor junk
+.DS_Store
+.idea/
+.vscode/
